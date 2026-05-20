@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "RoomSplit",
+    "slug": "roomsplitmobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F5F7"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.roomsplit.app",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": false,
+          "NSExceptionDomains": {
+            "room-split.vercel.app": {
+              "NSExceptionAllowsInsecureHTTPLoads": false,
+              "NSIncludesSubdomains": true
+            }
+          }
+        }
+      }
+    },
+    "android": {
+      "package": "com.roomsplit.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F5F5F7"
+      },
+      "statusBar": {
+        "backgroundColor": "#F5F5F7",
+        "barStyle": "dark-content",
+        "translucent": false
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "92a1db1f-cd6f-4bb2-9301-c78218a82d07"
+      }
+    }
+  }
+}
