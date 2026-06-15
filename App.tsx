@@ -86,8 +86,9 @@ export default function App() {
           style={[styles.webview, { backgroundColor: bg }]}
           injectedJavaScript={INJECT_JS}
           onMessage={handleMessage}
-          onLoadStart={() => setLoading(true)}
           onLoadEnd={() => setLoading(false)}
+          onError={() => setLoading(false)}
+          onHttpError={() => setLoading(false)}
           onNavigationStateChange={handleNavChange}
           javaScriptEnabled
           domStorageEnabled
